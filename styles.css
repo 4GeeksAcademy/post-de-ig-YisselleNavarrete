@@ -1,0 +1,71 @@
+body {
+  background: #111;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.post {
+  width: 400px;
+  background: #fff;
+  border: 1px solid #ccc;
+}
+
+/* HEADER */
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+/* Agrupa icono + texto */
+.left-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Hace que el texto esté en columna */
+.user-text {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Estilos de texto */
+.top-text {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.bottom-text {
+    font-size: 12px;
+    color: black;
+}
+
+/* IMAGEN */
+.post-img img {
+  width: 100%;
+  display: block;
+}
+
+/* ICONOS */
+.post-icons {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.left-icons span,
+.right-icon span {
+  margin-right: 10px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* BODY */
+.post-body {
+  padding: 10px;
+  font-size: 14px;
+}
